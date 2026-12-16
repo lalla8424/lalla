@@ -17,8 +17,24 @@ export function Header() {
             className="h-12 w-auto -mr-2"
             priority
           />
-          <span className="text-lg font-bold text-black uppercase tracking-wide" style={{ fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif" }}>
-            Lalla Art Lab
+          <span className="inline-flex w-max flex-col leading-none">
+            <span
+              className="text-lg font-bold text-black uppercase tracking-wide"
+              style={{ fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif" }}
+            >
+              Lalla Art Lab
+            </span>
+            <span
+              className="mt-0.5 flex w-full items-baseline text-[10px] font-medium text-black/70 sm:text-[11px]"
+              aria-label="랄라아트랩 미술학원"
+            >
+              <span className="flex min-w-0 flex-1 justify-between pr-[0.08em]">
+                {Array.from("랄라아트랩미술학").map((char, index) => (
+                  <span key={`${char}-${index}`}>{char}</span>
+                ))}
+              </span>
+              <span>원</span>
+            </span>
           </span>
         </Link>
         <MobileNav />
